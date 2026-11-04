@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3 — 2026-11-04
+
+- Build and publish with patched supported Node.js releases.
+- Remove vulnerable transitive dependencies from the Mocha development toolchain.
+- Synchronize generated runtime version metadata with the published package version.
+
 ## 1.0.1 (2026-09-28)
 
 - Standardize package documentation, preserve the API reference and upstream attribution, and add Stackline community links.
