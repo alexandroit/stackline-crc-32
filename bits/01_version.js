@@ -1,1 +1,1 @@
-CRC32.version = '1.0.3';
+CRC32.version = '1.0.4';
